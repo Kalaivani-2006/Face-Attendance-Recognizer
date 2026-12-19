@@ -1,0 +1,7 @@
+dataset/
+trainer/
+venv/
+__pycache__/
+*.pyc
+attendance.csv
+students.csv
